@@ -1,0 +1,39 @@
+{
+  "name": "glass-sky-mv-remotion",
+  "version": "1.0.0",
+  "private": false,
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio",
+    "typecheck": "tsc --noEmit",
+    "bundle": "remotion bundle src/index.ts --out-dir=out/_bundle",
+    "render:full": "remotion render src/index.ts GlassSkyFullMV out/_raw_1080p30.mp4 --codec=h264 --crf=18 --pixel-format=yuv420p --concurrency=6",
+    "render:smoke": "remotion render src/index.ts SmokeTestMV out/smoke_test.mp4 --codec=h264 --crf=18 --pixel-format=yuv420p"
+  },
+  "dependencies": {
+    "@fontsource/jetbrains-mono": "^5.2.0",
+    "@fontsource/noto-sans-sc": "^5.2.0",
+    "@fontsource/noto-serif-sc": "^5.2.0",
+    "@remotion/bundler": "^4.0.0",
+    "@remotion/cli": "^4.0.0",
+    "@remotion/media-utils": "^4.0.0",
+    "@remotion/noise": "^4.0.0",
+    "@remotion/paths": "^4.0.0",
+    "@remotion/renderer": "^4.0.0",
+    "@remotion/shapes": "^4.0.0",
+    "@remotion/transitions": "^4.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.8.0"
+  },
+  "allowScripts": {
+    "esbuild@0.28.1": true
+  },
+  "description": "《玻璃の空》× ヰ世界情緒 Full-Length 4m25s Anime PV built with Remotion, Blender 5.2 Cel-Shaded 3D, and Gemini 4 Neon (Extra High) @ Antigravity",
+  "license": "MIT"
+}

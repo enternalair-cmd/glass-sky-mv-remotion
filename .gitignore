@@ -1,0 +1,37 @@
+# Dependencies & Build Caches
+node_modules/
+.remotion/
+audio-tools/.venv/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+debug.log
+*.log
+
+# Secrets, Credentials & Local Env (NEVER COMMIT!)
+secrets/
+.secrets/
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+*gcp-sa*.json
+*credentials*.json
+
+# Rendered Video Outputs & Bundles
+out/
+*.mp4
+*.mov
+*.mkv
+*.avi
+
+# Copyrighted Audio & Third-Party Reference Artwork (Supply Locally)
+public/assets/song.mp3
+public/assets/*.mp3
+public/assets/*.wav
+public/assets/*.flac
+public/assets/ref_*
+public/assets/refs_*/
+public/assets/gen/
